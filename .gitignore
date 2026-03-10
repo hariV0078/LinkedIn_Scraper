@@ -1,0 +1,24 @@
+# Environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# Logs and outputs
+*.log
+*.csv
+*debug*.html
+*debug*.png
+analysis_output*.txt
+analyze_debug_html.py
+scraper_log.txt
+scraper_debug.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
